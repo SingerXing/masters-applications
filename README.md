@@ -12,8 +12,6 @@ Thank you for supporting my graduate studies. This page brings together upcoming
 
 | Deadline | School | Program | Status |
 |---|---|---|---|
-| December 1, 2026 | NYU | MS in Financial Engineering |  |
-| December 1, 2026 | Cornell | M.Eng. in Operations Research and Information Engineering |  |
 | December 5, 2026 | Georgia Tech | [MS in Quantitative and Computational Finance](Georgia-Tech-MS-in-Quantitative-and-Computational-Finance.md) | Not submitted |
 
 These are the application deadlines in my current schedule. I’ll share recommendation submission links and any recommender-specific instructions directly.
