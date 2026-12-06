@@ -6,14 +6,15 @@ Thank you for supporting my graduate studies. This page brings together upcoming
 
 ## Updates for recommenders
 
-### Information sessions on Tuesday, December 8, 2026
+### Information sessions on December 7–8, 2026
 
-**I’ll post my Columbia and Duke notes here after the sessions.**
+**I’ll post my session notes here afterward.**
 
-| Time (Central) | Session |
-|---|---|
-| **8:30 a.m.** | [Columbia IEOR MS Application Q&A](https://ieor.columbia.edu/meet-or-visit-us) |
-| **11 a.m.–noon** | [Duke MIDS alumni and career outcomes session](https://datascience.duke.edu/about/news/mids-info-session-with-alumni/) |
+| Date | Time (Central) | Session |
+|---|---|---|
+| **Monday, December 7** | **7:00 a.m.** | [NYU Courant MS in Mathematics in Finance info session](https://math-finance.cims.nyu.edu/event/ms-mathematics-in-finance-info-session-2/) |
+| **Tuesday, December 8** | **8:30 a.m.** | [Columbia IEOR MS Application Q&A](https://ieor.columbia.edu/meet-or-visit-us) |
+| **Tuesday, December 8** | **11 a.m.–noon** | [Duke MIDS alumni and career outcomes session](https://datascience.duke.edu/about/news/mids-info-session-with-alumni/) |
 
 **Georgia Tech MS in Analytics:** [No upcoming session listed](https://www.analytics.gatech.edu/news-events). I’ll add the date here when another session is announced and post my notes afterward.
 
