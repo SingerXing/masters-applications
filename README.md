@@ -14,6 +14,7 @@ Thank you for supporting my graduate studies. This page brings together upcoming
 |---|---|---|
 | **Monday, December 7** | **7:00 a.m.** | [NYU Courant MS in Mathematics in Finance info session](https://math-finance.cims.nyu.edu/event/ms-mathematics-in-finance-info-session-2/) |
 | **Tuesday, December 8** | **8:30 a.m.** | [Columbia IEOR MS Application Q&A](https://ieor.columbia.edu/meet-or-visit-us) |
+| **Tuesday, December 8** | **9–10 a.m.** | [MIT Sloan MFin Application Q&A](https://applymitsloan.mit.edu/register/MFinAppQA12_8) |
 | **Tuesday, December 8** | **11 a.m.–noon** | [Duke MIDS alumni and career outcomes session](https://datascience.duke.edu/about/news/mids-info-session-with-alumni/) |
 
 **Georgia Tech MS in Analytics:** [No upcoming session listed](https://www.analytics.gatech.edu/news-events). I’ll add the date here when another session is announced and post my notes afterward.
