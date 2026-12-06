@@ -8,6 +8,25 @@ Thank you for supporting my graduate studies. This page brings together upcoming
 >
 > I’m sorry if this makes planning ahead a little less convenient. For later deadlines, I’ll make sure to email you a reminder and the submission details 14 days in advance, so you won’t need to keep checking this page. Thank you so much for your time and support.
 
+## Updates for recommenders
+
+### Information sessions
+
+I’ll add my Columbia and Duke session notes here after December 8. All times are Central.
+
+| Date and time | Session |
+|---|---|
+| Tuesday, December 8, 8:30 a.m. | [Columbia IEOR MS Application Q&A](https://ieor.columbia.edu/meet-or-visit-us) |
+| Tuesday, December 8, 11 a.m.–noon | [Duke MIDS alumni and career outcomes session](https://datascience.duke.edu/about/news/mids-info-session-with-alumni/) |
+
+[Georgia Tech’s on-campus MS in Analytics events calendar](https://www.analytics.gatech.edu/news-events) currently lists no upcoming session. I’ll add the date here when another session is announced and post my notes afterward.
+
+### UW–Madison MXM research update
+
+I’ve updated my research write-up with a follow-up experiment. I compared individual measurements and regional averages using one input from each of the same five regions. Regional averages helped the model recover broad patterns, while individual measurements generally gave better estimates at locations we did not observe. The comparison helped me see why the best choice depends on what we want the model to recover.
+
+The [public project overview](https://github.com/SingerXing/learning-statistically-accurate-dynamics) provides background on the project. I’m happy to share the updated write-up directly.
+
 ## Upcoming application deadlines
 
 | Deadline | School | Program |
