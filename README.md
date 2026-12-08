@@ -10,7 +10,7 @@ Thank you for supporting my graduate studies. This page brings together upcoming
 
 **I’ll post my session notes here afterward.**
 
-| Date | Time (Central) | Session |
+| Date | Time (Central) | Key Points for Recommenders |
 |---|---|---|
 | **Monday, December 7** | **7:00 a.m.** | [NYU Courant MS in Mathematics in Finance info session](https://math-finance.cims.nyu.edu/event/ms-mathematics-in-finance-info-session-2/) |
 | **Tuesday, December 8** | **8:30 a.m.** | [Columbia IEOR MS Application Q&A](https://ieor.columbia.edu/meet-or-visit-us) |
