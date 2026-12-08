@@ -12,7 +12,7 @@ Thank you for supporting my graduate studies. This page brings together upcoming
 
 | Date | Time (Central) | Key Points for Recommenders |
 |---|---|---|
-| **Monday, December 7** | **7:00 a.m.** | [NYU Courant MS in Mathematics in Finance info session](https://math-finance.cims.nyu.edu/event/ms-mathematics-in-finance-info-session-2/) |
+| **Monday, December 7** | **7:00 a.m.** | [NYU Courant MS in Mathematics in Finance info session](https://math-finance.cims.nyu.edu/event/ms-mathematics-in-finance-info-session-2/)<br>The speakers emphasized that NYU Courant prefers applicants with a **strong background in mathematics**. |
 | **Tuesday, December 8** | **8:30 a.m.** | [Columbia IEOR MS Application Q&A](https://ieor.columbia.edu/meet-or-visit-us)<br>For **Financial Engineering**, the admissions team would like professors to comment on my **mathematical skills**. |
 | **Tuesday, December 8** | **9–10 a.m.** | [MIT Sloan MFin Application Q&A](https://applymitsloan.mit.edu/register/MFinAppQA12_8)<br>If 13 months of internship experience, a 3.9 GPA, and a 338 on the GRE are considered average, I’m starting to think MIT is looking for geniuses! I didn’t get any specific tips for recommendation letters from this session, so please feel free to share whatever stands out to you about me and my work. |
 | **Tuesday, December 8** | **11 a.m.–noon** | [Duke MIDS alumni and career outcomes session](https://datascience.duke.edu/about/news/mids-info-session-with-alumni/)<br>Duke’s MIDS students come from a wide range of backgrounds, and the speakers didn’t single out any particular type of applicant. |
